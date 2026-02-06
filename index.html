@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Flow Board</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  🗂 Task Progress Dashboard
+  <button id="weatherBtn" class="weather-btn">🌤</button>
+</header>
+
+<div id="weatherBox" class="weather-box" style="display:none;">
+  <strong>Chennai Weather</strong>
+  <p id="uiTemp"></p>
+  <p id="uiWind"></p>
+  <p id="uiTime"></p>
+</div>
+
+
+<div id="weatherBox" class="weather-box" style="display:none;">
+  <h3>Chennai Weather</h3>
+  <p id="uiTemp"></p>
+  <p id="uiWind"></p>
+  <p id="uiTime"></p>
+</div>
+
+<div class="board">
+<div class="column">
+  <h2>Home</h2>
+  <button id="addTaskBtn">➕ Add Task</button>
+  <button id="viewTaskBtn">👁 View Tasks</button>
+</div>
+
+
+    <div class="column">
+      <h2>Todo</h2>
+      <ul id="todoList"></ul>
+    </div>
+
+    <div class="column">
+      <h2>In Progress</h2>
+      <ul id="progressList"></ul>
+    </div>
+
+    <div class="column">
+      <h2>Status</h2>
+      <ul id="statusList"></ul>
+    </div>
+
+  </div>
+
+  <div class="modal" id="taskModal">
+    <div class="modal-box">
+      <h3>Task Details</h3>
+
+      <input id="titleInput" placeholder="Task Title">
+      <textarea id="descInput" placeholder="Task Description"></textarea>
+      <input id="totalHours" type="number" placeholder="Total Hours Required">
+      <input id="doneHours" type="number" placeholder="Hours Completed">
+
+      <div class="modal-actions">
+        <button id="saveBtn">Save</button>
+        <button id="deleteBtn">Delete</button>
+        <button id="closeBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

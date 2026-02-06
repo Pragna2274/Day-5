@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #fff6d5;
+}
+
+header {
+  text-align: center;
+  padding: 15px;
+  font-size: 24px;
+  font-weight: 600;
+  background: #f4c430;
+  color: #4b3b00;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  height: calc(100vh - 70px);
+}
+
+.column {
+  padding: 15px;
+  border-right: 2px solid #e0b100;
+  background: #ffefad;
+}
+
+.column h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #5a4300;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #f4c430;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e3b000;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #fff9db;
+  padding: 10px;
+  margin: 6px 0;
+  border-left: 5px solid #f4c430;
+  cursor: pointer;
+}
+
+.green { background: #b6f2b6; }
+.yellow { background: #fff1a8; }
+.red { background: #ffb3b3; }
+.gray { background: #e0e0e0; }
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+.modal-box {
+  background: #fff6d5;
+  width: 350px;
+  margin: 8% auto;
+  padding: 20px;
+}
+
+.modal-box input,
+.modal-box textarea {
+  width: 100%;
+  margin: 8px 0;
+  padding: 8px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+}
+.highlight {
+  box-shadow: inset 0 0 0 3px #f4c430;
+}
+.column button {
+  margin-bottom: 12px;
+}
+header {
+  position: relative;
+  text-align: center;
+  padding: 15px;
+  font-size: 24px;
+  font-weight: 600;
+  background: #f4c430;
+  color: #4b3b00;
+}
+
+/* Small corner weather button */
+.weather-btn {
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: #967d00;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.weather-btn:hover {
+  background: #c4a911;
+}
+.weather-box {
+  position: fixed;
+  top: 70px;
+  right: 20px;
+  background: #fff;
+  padding: 14px;
+  width: 220px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
